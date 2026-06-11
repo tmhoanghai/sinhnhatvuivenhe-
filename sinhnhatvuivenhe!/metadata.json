@@ -1,0 +1,8 @@
+{
+  "name": "happybirthday",
+  "description": "A 3D rotating heart made of glowing particles",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
